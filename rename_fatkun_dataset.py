@@ -25,4 +25,4 @@ for folder in os.listdir(SOURCE_DIR):
         print(f"[{counter}] {fname} → {new_name}")
         counter += 1
 
-print(f"\n Selesai rename semua gambar berdasarkan folder → total: {counter-1} gambar.")
+#print(f"\n Selesai rename semua gambar berdasarkan folder → total: {counter-1} gambar.")
